@@ -71,7 +71,7 @@ The dashboard supports energy planning and operational decision-making by provid
 
 ## 👨‍💻 Author
 
-Your Name
+Your Name : Goni Rusesh
 
-LinkedIn:
-GitHub:
+LinkedIn: www.linkedin.com/in/goni-rusesh-18552024a
+GitHub: https://github.com/GONI-RUSESH
