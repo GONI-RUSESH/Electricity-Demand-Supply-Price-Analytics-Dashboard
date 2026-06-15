@@ -40,7 +40,8 @@ The dashboard provides interactive insights into electricity market performance,
 ---
 
 ## 🛠 Tools Used
-
+- My SQL
+- Python
 - Power BI
 - Excel
 - Power Query
